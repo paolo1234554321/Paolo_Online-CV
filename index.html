@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paolo Gutlay | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Paolo<span>Gutlay</span></div>
+            <ul class="nav-links">
+                <li><a href="#" onclick="showPage('home')">Home</a></li>
+                <li><a href="#" onclick="showPage('profile')">Profile</a></li>
+                <li><a href="#" onclick="showPage('education')">Education</a></li>
+                <li><a href="#" onclick="showPage('skills')">Skills</a></li>
+                <li><a href="#" onclick="showPage('experience')">Experience</a></li>
+                <li><a href="#" onclick="showPage('certificates')">Certificates</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="home" class="page active">
+            <div class="hero-content">
+                <h1>Hi, I'm <span>Paolo Gutlay</span></h1>
+                <p>Highly motivated IT graduate with a foundation in Networking and Configuration, eager to contribute to digital government initiatives.</p>
+            </div>
+            <div class="hero-image">
+                <div class="image-frame">
+                    <img src="image/profile.jpg" alt="Paolo Gutlay">
+                </div>
+            </div>
+        </section>
+
+        <section id="profile" class="page">
+            <div class="content-box">
+                <h2>Professional Profile</h2>
+                <p>Highly motivated Bachelor of Science In Information Technology graduate with a foundation in Networking and Configuration. During my time at Sorsogon State University- Bulan Campus, I developed a keen interest in National Agencies through Department of Information and Communications Technology internship program. I am an adaptable to task and eager to learn.</p>
+            </div>
+        </section>
+
+        <section id="education" class="page">
+            <div class="content-box">
+                <h2>Education</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="dot"></div>
+                        <div class="timeline-content">
+                            <h4>BS In Information Technology</h4>
+                            <p>Sorsogon State University- Bulan Campus | 2022-2026</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="dot"></div>
+                        <div class="timeline-content">
+                            <h4>Accountancy Business Management (ABM)</h4>
+                            <p>Bulan National High School | 2020-2022</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="dot"></div>
+                        <div class="timeline-content">
+                            <h4>Junior High School</h4>
+                            <p>Butag National High School | 2016-2020</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="page">
+            <div class="content-box">
+                <h2>Skills</h2>
+                <div class="skills-grid">
+                    <span>Basic Networking</span><span>Basic Encoding</span>
+                    <span>Basic Designing</span><span>Teamwork</span>
+                    <span>Time Management</span><span>Effective Communication</span>
+                    <span>Adaptable</span><span>Dependable</span><span>Quick Learner</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="page">
+            <div class="content-box">
+                <h2>Work Experience</h2>
+                <div class="item">
+                    <h4>DICT Support Staff</h4>
+                    <p>2026-Present | Assisted in Installation of Free Wi-Fi to National Government Agencies in Sorsogon.</p>
+                </div>
+                <div class="item">
+                    <h4>Kitchen One</h4>
+                    <p>2021-2024 | Customer Service & Delivery Rider. Developed Capstone 2 Web App.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="certificates" class="page">
+            <div class="content-box">
+                <h2>Certificates</h2>
+                <div class="cert-grid">
+                    <div class="cert-item">
+                        <div class="cert-img-holder">
+                            <img src="image/digital_cert.jpg" alt="Certificate 1" onclick="expandImage(this)">
+                        </div>
+                        <p>Create Digital Content, Communicate and Collaborate Online</p>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-img-holder">
+                            <img src="image/networking_cert.jpg" alt="Certificate 2" onclick="expandImage(this)">
+                        </div>
+                        <p>Networking Basics</p>
+                    </div>
+                    <div class="cert-item">
+                        <div class="cert-img-holder">
+                            <img src="image/cybersafe_cert.jpg" alt="Certificate 3" onclick="expandImage(this)">
+                        </div>
+                        <p>Cybersafe Sanctuaries: Building a Digital Fortress for your Kids</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="imageModal" class="modal" onclick="closeModal()">
+        <span class="close-btn">&times;</span>
+        <img class="modal-content" id="expandedImg">
+    </div>
+
+    <footer>
+        <div class="footer-info">
+            <span><i class="fas fa-phone"></i> +63 9706340966</span>
+            <span><i class="fas fa-envelope"></i> paologutlay@gmail.com</span>
+            <span><i class="fas fa-map-marker-alt"></i> Bulan, Sorsogon</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
